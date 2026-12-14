@@ -1,0 +1,78 @@
+/* GENERAL DESIGN */
+body {
+    background-color: #F5EFE6;
+    color: #4B3621;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* WEBSITE HEADING */
+h1 {
+    background-color: #8B6F47;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+/* SUB HEADING */
+h2 {
+    color: #8B6F47;
+    text-align: center;
+}
+
+/* NAVIGATION BAR */
+.navigation {
+    background-color: #D8C3A5;
+    text-align: center;
+    padding: 18px;
+}
+
+.navigation a {
+    color: #4B3621;
+    text-decoration: none;
+    padding: 15px;
+    font-weight: bold;
+}
+
+/* HOVER EFFECT */
+.navigation a:hover {
+    background-color: #8B6F47;
+    color: white;
+}
+
+/* CONTENT BOX */
+.content {
+    background-color: #FFFDF9;
+    border: 1px solid #D8C3A5;
+    padding: 25px;
+    margin: 30px;
+    text-align: center;
+}
+
+/* IMAGE */
+img {
+    border: 4px solid #D8C3A5;
+    padding: 5px;
+}
+
+/* TABLE */
+table {
+    border-collapse: collapse;
+    margin: auto;
+    background-color: #FFFDF9;
+}
+
+td, th {
+    border: 1px solid #B69B7D;
+    padding: 12px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #8B6F47;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
